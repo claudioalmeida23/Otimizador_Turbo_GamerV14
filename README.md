@@ -149,7 +149,7 @@ Caso tenha criado um ponto de restauração (opção 2), também é possível re
 ## 👤 Autor
 
 **Claudio Almeida.CAAS**
-Repositório: [Otimizador_Turbo_GamerV12](https://github.com/claudioalmeida23/Otimizador_Turbo_GamerV12)
+Repositório: (https://github.com/claudioalmeida23/Otimizador_Turbo_GamerV14)
 
 ---
 
